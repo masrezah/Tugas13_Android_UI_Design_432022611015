@@ -53,27 +53,33 @@ Halaman Bahasa berisi informasi lokalisasi aplikasi. Pada halaman ini ditampilka
 
 ### 1. Light Mode - Beranda
 
-![Light Mode Beranda](Screenshot/01_Light_Mode_Beranda.jpg)
+<p align="center">
+  <img src="Screenshot/01_Light_Mode_Beranda.jpg" alt="Tampilan Beranda pada Light Mode" width="260">
+</p>
 
 ### 2. Light Mode - Komponen
 
-![Light Mode Komponen](Screenshot/02_Light_Mode_Komponen.jpg)
+<p align="center">
+  <img src="Screenshot/02_Light_Mode_Komponen.jpg" alt="Tampilan halaman Komponen pada Light Mode" width="260">
+</p>
 
 ### 3. Dark Mode - Komponen
 
-![Dark Mode Komponen](Screenshot/03_Dark_Mode_Komponen.jpg)
+<p align="center">
+  <img src="Screenshot/03_Dark_Mode_Komponen.jpg" alt="Tampilan halaman Komponen pada Dark Mode" width="260">
+</p>
 
 ### 4. Snackbar Simpan Data
 
-![Snackbar Simpan Data](Screenshot/04_Snackbar_Simpan_Data.jpg)
+<p align="center">
+  <img src="Screenshot/04_Snackbar_Simpan_Data.jpg" alt="Tampilan Snackbar setelah data berhasil disimpan" width="260">
+</p>
 
 ### 5. Localization Bahasa Indonesia
 
-![Localization Bahasa Indonesia](Screenshot/05_Localization_Bahasa.jpg)
-
-## Penjelasan Precedence Theme, Style, dan View Attributes
-
-Urutan prioritas desain pada Android dimulai dari **View Attributes**, kemudian **Style**, lalu **Theme**. Jika sebuah komponen memiliki pengaturan warna, ukuran teks, atau properti tampilan yang sama pada ketiga bagian tersebut, maka nilai yang ditulis langsung pada view di file XML akan digunakan terlebih dahulu karena bersifat paling spesifik. Jika atribut langsung pada view tidak tersedia, Android akan mengambil nilai dari style yang diterapkan pada komponen tersebut. Jika style juga tidak mengatur nilai tersebut, maka Android akan menggunakan nilai global dari theme aplikasi. Dengan urutan ini, theme digunakan untuk mengatur tampilan umum aplikasi, style digunakan untuk menjaga konsistensi komponen yang berulang, sedangkan view attributes digunakan untuk penyesuaian khusus pada satu komponen tertentu.
+<p align="center">
+  <img src="Screenshot/05_Localization_Bahasa.jpg" alt="Tampilan halaman Localization Bahasa Indonesia" width="260">
+</p>
 
 ## File Penting yang Digunakan
 
@@ -100,6 +106,7 @@ Urutan prioritas desain pada Android dimulai dari **View Attributes**, kemudian 
 6. Logika Aplikasi  
    Lokasi: `app/src/main/java/com/example/tugas13uidesign/MainActivity.kt`  
    Keterangan: Mengatur navigasi, input, penyimpanan data, dan Snackbar.
+
 ## Material Components yang Digunakan
 
 Aplikasi ini menggunakan beberapa komponen dari Material Components Library. Komponen tersebut digunakan bukan hanya sebagai tampilan, tetapi juga memiliki fungsi di dalam aplikasi. `TextInputLayout` dan `TextInputEditText` digunakan untuk input nama dan NIM. `MaterialButton` digunakan untuk tombol simpan dan hapus data. `MaterialCardView` digunakan untuk menampilkan konten dalam bentuk kartu. `BottomNavigationView` digunakan untuk berpindah halaman. `FloatingActionButton` digunakan sebagai tombol aksi tambahan. `Snackbar` digunakan untuk menampilkan pesan setelah pengguna melakukan aksi tertentu.
