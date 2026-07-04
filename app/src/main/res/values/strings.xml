@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tugas 13 UI Design</string>
+    <string name="toolbar_title">Tugas 13</string>
+
+    <string name="header_title">Desain Antarmuka Android</string>
+    <string name="header_subtitle">Aplikasi ini menampilkan tema, tipografi, komponen Material, dan lokalisasi secara ringkas.</string>
+
+    <string name="nav_home">Beranda</string>
+    <string name="nav_components">Komponen</string>
+    <string name="nav_language">Bahasa</string>
+
+    <string name="home_title">Ringkasan Tugas</string>
+    <string name="home_description">Proyek ini dibuat untuk memenuhi Tugas 13 App UI Design dengan tampilan sederhana dan fungsional.</string>
+    <string name="requirement_theme">Tema terang dan gelap</string>
+    <string name="requirement_typography">Tipografi menggunakan satuan sp</string>
+    <string name="requirement_material">Komponen Material interaktif</string>
+    <string name="requirement_locale">Teks memakai resource dan mendukung bahasa alternatif</string>
+    <string name="home_note_title">Catatan Implementasi</string>
+    <string name="home_note_body">Layout menggunakan atribut start dan end agar aman untuk bahasa kanan-ke-kiri.</string>
+
+    <string name="component_title">Form Identitas</string>
+    <string name="component_description">Masukkan nama dan NIM. Data akan disimpan di perangkat dan ditampilkan kembali saat aplikasi dibuka.</string>
+    <string name="input_name_hint">Nama mahasiswa</string>
+    <string name="input_name_helper">Contoh: Alfian Nur Ardhi</string>
+    <string name="input_nim_hint">NIM</string>
+    <string name="input_nim_helper">Masukkan NIM sesuai data tugas.</string>
+    <string name="button_save">Simpan data</string>
+    <string name="button_clear">Hapus</string>
+    <string name="preview_title">Pratinjau Data</string>
+    <string name="preview_empty">Belum ada data yang disimpan.</string>
+    <string name="preview_saved">Nama: %1$s\nNIM: %2$s</string>
+    <string name="error_required">Nama dan NIM wajib diisi.</string>
+    <string name="snackbar_saved">Data berhasil disimpan.</string>
+    <string name="snackbar_cleared">Data dihapus.</string>
+    <string name="snackbar_ok">OK</string>
+
+    <string name="language_title">Lokalisasi</string>
+    <string name="language_description">Seluruh teks pengguna dipindahkan ke strings.xml. Versi bahasa alternatif tersedia melalui folder values-b+id.</string>
+    <string name="language_current_label">Bahasa perangkat</string>
+    <string name="language_rtl_label">Dukungan RTL</string>
+    <string name="language_rtl_value">Aktif melalui start/end dan layoutDirection locale</string>
+    <string name="button_check_language">Cek bahasa</string>
+    <string name="snackbar_language">Bahasa aktif: %1$s</string>
+
+    <string name="fab_content_description">Tampilkan informasi halaman</string>
+    <string name="fab_home_message">Bagian Beranda berisi ringkasan syarat tugas.</string>
+    <string name="fab_component_message">Bagian Komponen memakai TextInputLayout, MaterialButton, CardView, FAB, BottomNavigation, dan Snackbar.</string>
+    <string name="fab_language_message">Bagian Bahasa membuktikan localization dan RTL-ready layout.</string>
+</resources>

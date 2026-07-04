@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Assignment 13 UI Design</string>
+    <string name="toolbar_title">Assignment 13</string>
+
+    <string name="header_title">Android Interface Design</string>
+    <string name="header_subtitle">This app presents theme, typography, Material components, and localization in a concise interface.</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_components">Components</string>
+    <string name="nav_language">Language</string>
+
+    <string name="home_title">Assignment Summary</string>
+    <string name="home_description">This project was built for Assignment 13 App UI Design with a simple and functional interface.</string>
+    <string name="requirement_theme">Light and dark theme</string>
+    <string name="requirement_typography">Typography uses sp units</string>
+    <string name="requirement_material">Interactive Material components</string>
+    <string name="requirement_locale">Text uses resources and supports an alternative language</string>
+    <string name="home_note_title">Implementation Note</string>
+    <string name="home_note_body">The layout uses start and end attributes so it remains safe for right-to-left languages.</string>
+
+    <string name="component_title">Student Identity Form</string>
+    <string name="component_description">Enter name and student ID. The data is stored on the device and shown again when the app is opened.</string>
+    <string name="input_name_hint">Student name</string>
+    <string name="input_name_helper">Example: Alfian Nur Ardhi</string>
+    <string name="input_nim_hint">Student ID</string>
+    <string name="input_nim_helper">Enter the student ID used for the assignment.</string>
+    <string name="button_save">Save data</string>
+    <string name="button_clear">Clear</string>
+    <string name="preview_title">Data Preview</string>
+    <string name="preview_empty">No data has been saved.</string>
+    <string name="preview_saved">Name: %1$s\nStudent ID: %2$s</string>
+    <string name="error_required">Name and student ID are required.</string>
+    <string name="snackbar_saved">Data saved successfully.</string>
+    <string name="snackbar_cleared">Data cleared.</string>
+    <string name="snackbar_ok">OK</string>
+
+    <string name="language_title">Localization</string>
+    <string name="language_description">All user-facing text is moved to strings.xml. An alternative language version is available through values-b+en.</string>
+    <string name="language_current_label">Device language</string>
+    <string name="language_rtl_label">RTL support</string>
+    <string name="language_rtl_value">Enabled through start/end and locale layoutDirection</string>
+    <string name="button_check_language">Check language</string>
+    <string name="snackbar_language">Active language: %1$s</string>
+
+    <string name="fab_content_description">Show page information</string>
+    <string name="fab_home_message">The Home section contains the assignment requirement summary.</string>
+    <string name="fab_component_message">The Components section uses TextInputLayout, MaterialButton, CardView, FAB, BottomNavigation, and Snackbar.</string>
+    <string name="fab_language_message">The Language section proves localization and RTL-ready layout.</string>
+</resources>
